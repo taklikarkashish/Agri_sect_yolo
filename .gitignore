@@ -1,0 +1,9 @@
+agri_sect_model/
+venv/
+__pycache__/
+*.pt
+*.pth
+*.zip
+*.rar
+runs/
+datasets/
